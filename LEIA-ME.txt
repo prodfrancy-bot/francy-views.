@@ -1,0 +1,17 @@
+FRANCY VIEWS — projeto inicial Android
+
+Este pacote contém o código-fonte de um app Android simples com navegador integrado,
+tema preto e neon azul, campo para links do Instagram e navegação voltar/avançar.
+
+Como gerar o APK:
+1. Instale Android Studio: https://developer.android.com/studio
+2. Abra a pasta FrancyViewsAndroid no Android Studio.
+3. Aguarde o Gradle sincronizar. Se necessário, aceite instalar o Android SDK 35.
+4. No menu Build, escolha Build Bundle(s) / APK(s) > Build APK(s).
+5. O APK de teste será gerado em app/build/outputs/apk/debug/app-debug.apk.
+
+Observações:
+- Este é um projeto inicial, não um APK já compilado.
+- O Instagram pode limitar login ou alguns recursos em navegadores incorporados.
+  Se isso acontecer, use o app oficial do Instagram para entrar e gerenciar a conta.
+- Não automatiza views, não simula usuários e não tenta manipular métricas.
