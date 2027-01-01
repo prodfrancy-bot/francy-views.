@@ -15,3 +15,16 @@ Observações:
 - O Instagram pode limitar login ou alguns recursos em navegadores incorporados.
   Se isso acontecer, use o app oficial do Instagram para entrar e gerenciar a conta.
 - Não automatiza views, não simula usuários e não tenta manipular métricas.
+
+
+Compilação na nuvem pelo GitHub Actions:
+1. Envie todos os arquivos e pastas deste projeto para um repositório GitHub.
+   Não envie a pasta externa FrancyViewsAndroid; envie o conteúdo dela.
+2. Inclua também a pasta oculta .github/workflows/build-apk.yml.
+3. Abra a aba Actions do repositório.
+4. Se aparecer uma solicitação, habilite GitHub Actions para o repositório.
+5. Abra "Build Francy Views APK" e toque em "Run workflow", ou aguarde a compilação automática após enviar os arquivos.
+6. Quando o processo ficar verde (Success), abra a execução e baixe o artefato
+   "Francy-Views-debug-APK". Dentro do ZIP estará app-debug.apk.
+
+A compilação usa GitHub Actions. Não publique senhas, tokens ou dados de login no repositório.
